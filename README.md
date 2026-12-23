@@ -1,39 +1,56 @@
-### Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Maruf Kılıç, a software engineer from Türkiye. A small robot runs four code blocks (dream, design, build, play) and walks to a star.">
+</p>
 
-I'm Maruf, a passionate self-taught full stack web developer and a software engineer from Turkey. My passion for software lies with dreaming up ideas and making them come true with elegant interfaces. I take great care in the experience, architecture, and code quality of the things I build.
+I'm a self-taught full stack developer. I care about how a product feels to use, how it's put together, and how the code reads a year later.
 
-<!--
-I am also an open-source enthusiast and maintainer. I learned a lot from the open-source community and i love how collaboration and knowledge sharing happened through open-source.
--->
+Lately I've been building browser games that teach kids to think, count and code. **Every picture below is a real game. Click one and play.**
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://marufkilic.github.io/seyyah/"><img src="assets/seyyah.webp" alt="A wooden sailing ship with a boy and a cat on deck, Istanbul's skyline behind it"></a>
+      <h3>⛵ Seyyah</h3>
+      Board a ship, sail between cities, and pick up letters and English along the way. Works with a gamepad on the TV, and offline once installed.
+      <br><br>
+      <a href="https://marufkilic.github.io/seyyah/"><b>Play</b></a> · <a href="https://github.com/marufkilic/seyyah">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://marufkilic.github.io/robot-kodlama/"><img src="assets/robot.webp" alt="A block coding level where a robot is guided across a board"></a>
+      <h3>🤖 Robot Workshop</h3>
+      Snap blocks together to program a robot. Starts with simple sequences and works up to loops, functions, conditions and variables.
+      <br><br>
+      <a href="https://marufkilic.github.io/robot-kodlama/"><b>Play</b></a> · <a href="https://github.com/marufkilic/robot-kodlama">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://marufkilic.github.io/zeka-macerasi/"><img src="assets/zeka.webp" alt="A shape puzzle presented by an owl"></a>
+      <h3>🦉 Mind Adventure</h3>
+      Mirror images, paper folding, cube counting, memory and code breaking. The difficulty adjusts to the player.
+      <br><br>
+      <a href="https://marufkilic.github.io/zeka-macerasi/"><b>Play</b></a> · <a href="https://github.com/marufkilic/zeka-macerasi">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://marufkilic.github.io/minik-oyunlar/"><img src="assets/minik.webp" alt="A sheep, an empty tile and a patch of grass, with one big arrow button"></a>
+      <h3>🐑 Tiny Games</h3>
+      Eleven tablet games for children who can't read yet. Parents can record their own voice, and the game speaks with it.
+      <br><br>
+      <a href="https://marufkilic.github.io/minik-oyunlar/"><b>Play</b></a> · <a href="https://github.com/marufkilic/minik-oyunlar">Code</a>
+    </td>
+  </tr>
+</table>
 
-  <img align="right" alt="GIF" src="https://github.com/marufkilic/marufkilic/blob/master/code.gif?raw=true" width="500" height="320" />
+<sub>The games are in Turkish. They run in the browser, with nothing to download and no account to create.</sub>
 
-- :rocket: I’m looking for organizations to collaborate open-source projects as a volunteer!
-- 🔭 I’m currently trying to get a certificate on AWS!
-- 🤔 I'm looking for helping with solving coding issues!  
-- 💬 ask me about anything, i am happy to help;
-- 💼 any freelance work? do reach, [email](mailto:marufkilic@gmail.com) :)
+### What I work with
 
-**languages and tools:**  
+- **Backend**: Java, Spring Boot, Node.js, Python, GraphQL
+- **Frontend**: JavaScript, React, HTML and CSS
+- **Data**: PostgreSQL, MySQL, MongoDB
+- **Cloud**: AWS, Firebase
+- **Closer to the metal**: C and C++, including a [garage car counter](https://github.com/marufkilic/MicroProcessorGarajeProject) on an HCS12 board
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/spring-boot/spring-boot.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/graphql/graphql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
+### Say hello
 
-<!--END_SECTION:waka-->
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=marufkilic&show_icons=true&theme=gotham" alt="marufkilic" />
-
-
+Have an open source project that needs a hand, a freelance idea, or a bug that won't let go? Write to me at **[marufkilic@gmail.com](mailto:marufkilic@gmail.com)**.
